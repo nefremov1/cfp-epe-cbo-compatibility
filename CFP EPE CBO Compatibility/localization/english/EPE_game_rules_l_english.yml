@@ -1,0 +1,42 @@
+﻿l_english:
+
+ game_rule_category_expanded_mod_series: "@epe_icon_epe_rule!Expanded Mod Series"
+
+ rule_epe_fullface_helmets: "@epe_icon_epe_rule!EPE: Enclosed Helmets"
+ setting_default_epe_fullface_helmets: "Helmets Enabled (Default)"
+ setting_default_epe_fullface_helmets_desc: "Characters are allowed to wear helmets which fully cover the head and face."
+ setting_never_epe_fullface_helmets: "Helmets Disabled"
+ setting_never_epe_fullface_helmets_desc: "Characters will not wear helmets that fully cover the head and face."
+
+
+
+ rule_epe_inbred_options: "@epe_icon_epe_rule!EPE: Inbred Effects"
+ setting_default_epe_inbred: "Effects Enabled (Default)"
+ setting_default_epe_inbred_desc: "Characters with the Inbred trait will have facial deformities. This is purely cosmetic and not baked into the DNA."
+ setting_disable_epe_inbred: "Effects Disabled"
+ setting_disable_epe_inbred_desc: "Characters with the Inbred trait will not experience facial deformities."
+
+
+ rule_epe_clothes_sickness: "@epe_icon_epe_rule!EPE: Sick Gown"
+ setting_default_epe_clothes_sickness: "Sick Gown Enabled (Default)"
+ setting_default_epe_clothes_sickness_desc: "Characters will wear the sick gown clothing when ill."
+ setting_never_epe_clothes_sickness: "Sick Gown Disabled"
+ setting_never_epe_clothes_sickness_desc: "Characters will not wear sick gowns and wear their title specific clothes when ill."
+
+ rule_agot_balding: "@epe_icon_epe_rule!EPE: Character Balding"
+ setting_agot_vanilla_balding: "Enabled (Default)"
+ setting_agot_vanilla_balding_desc: "Characters will bald at the same rate as the vanilla game."
+ setting_agot_no_balding: "Disabled"
+ setting_agot_no_balding_desc: "Male Characters will never become bald using the vanilla system."
+
+ rule_epe_ruler_designer_clothes: "@epe_icon_epe_rule!EPE: Ruler Designer Clothes"
+ setting_default_epe_ruler_designer_cloth: "Enabled (Default)"
+ setting_default_epe_ruler_designer_cloth_desc: "Characters will wear nightgown in ruler designer."
+ setting_epe_ruler_designer_nude: "Disabled"
+ setting_epe_ruler_designer_nude_desc: "Characters will be nude in the ruler designer."
+
+ rule_epe_custom_adventurers: "@epe_icon_epe_rule!EPE: Custom Adventurers and Merchants"
+ setting_default_epe_custom_adventurers: "Enabled (Default)"
+ setting_default_epe_custom_adventurers_desc: "EPE's custom landless adventurers and merchants, such as the Smiling Khatun, appear at game start with their followers."
+ setting_never_epe_custom_adventurers: "Disabled"
+ setting_never_epe_custom_adventurers_desc: "EPE's custom landless adventurers and merchants, and their followers, do not appear. For a more vanilla experience."
