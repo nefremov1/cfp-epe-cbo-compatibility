@@ -30,7 +30,7 @@ The following exact configuration was used for the compatibility audit. Versions
 | 7 | [CBO Unofficial Animation](https://github.com/csirke128/CBO-Animation) | 1.14.1 | Core |
 | 8 | CFP CBO Patch | 2.10 | Core compatibility patch |
 | 9 | EPE CBO Patch | 4.7 | Core compatibility patch |
-| 10 | Congenital Beauty | 4.1 | Required for the included localization override |
+| 10 | [Congenital Beauty](https://steamcommunity.com/sharedfiles/filedetails/?id=2695438942) | 4.1 | Required for the included localization override |
 | 11 | [Carnalitas Love Reimagined](https://github.com/pharaox/carnalitas_sex) | 0.13.0 | Tested playset |
 | 12 | [Carnalitas Slavery Reimagined](https://github.com/pharaox/carnalitas_x) | 0.33.0 | Tested playset |
 | 13 | [Carnalitas Prostitution Reimagined](https://github.com/pharaox/carnalitas_pr) | 0.9.1 | Tested playset |
