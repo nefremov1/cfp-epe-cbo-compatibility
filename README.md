@@ -25,7 +25,7 @@ The following exact configuration was used for the compatibility audit. Versions
 | 2 | [Ethnicities and Portraits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2507209632) | 1.0 | Core |
 | 3 | [CFP + EPE Compatibility Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2996881191) | 6.8.0 | Core compatibility patch |
 | 4 | [Carnalitas](https://gitgud.io/cherisong/carnalitas) | 1.21.1.1 | Tested playset |
-| 5 | [CBO Unofficial Base](Ihttps://github.com/csirke128/CBO-Base) | 1.14.1 | Core |
+| 5 | [CBO Unofficial Base](https://github.com/csirke128/CBO-Base) | 1.14.1 | Core |
 | 6 | [CBO Unofficial Mesh](https://github.com/csirke128/CBO-Mesh) | 1.14.1 | Core |
 | 7 | [CBO Unofficial Animation](https://github.com/csirke128/CBO-Animation) | 1.14.1 | Core |
 | 8 | CFP CBO Patch | 2.10 | Core compatibility patch |
