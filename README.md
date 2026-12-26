@@ -24,17 +24,17 @@ The following exact configuration was used for the compatibility audit. Versions
 | 1 | [Community Flavor Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2220098919) | 3.3.9 | Core |
 | 2 | [Ethnicities and Portraits Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2507209632) | 1.0 | Core |
 | 3 | [CFP + EPE Compatibility Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=2996881191) | 6.8.0 | Core compatibility patch |
-| 4 | Carnalitas | 1.21.1.1 | Tested playset |
-| 5 | CBO Unofficial Base | 1.14.1 | Core |
-| 6 | CBO Unofficial Mesh | 1.14.1 | Core |
-| 7 | CBO Unofficial Animation | 1.14.1 | Core |
+| 4 | [Carnalitas](https://gitgud.io/cherisong/carnalitas) | 1.21.1.1 | Tested playset |
+| 5 | [CBO Unofficial Base](Ihttps://github.com/csirke128/CBO-Base) | 1.14.1 | Core |
+| 6 | [CBO Unofficial Mesh](https://github.com/csirke128/CBO-Mesh) | 1.14.1 | Core |
+| 7 | [CBO Unofficial Animation](https://github.com/csirke128/CBO-Animation) | 1.14.1 | Core |
 | 8 | CFP CBO Patch | 2.10 | Core compatibility patch |
 | 9 | EPE CBO Patch | 4.7 | Core compatibility patch |
 | 10 | Congenital Beauty | 4.1 | Required for the included localization override |
-| 11 | Carnalitas Love Reimagined | 0.13.0 | Tested playset |
-| 12 | Carnalitas Slavery Reimagined | 0.33.0 | Tested playset |
-| 13 | Carnalitas Prostitution Reimagined | 0.9.1 | Tested playset |
-| 14 | Carnalitas Historical Prostitution Doctrines | 0.5.0 | Tested playset |
+| 11 | [Carnalitas Love Reimagined](https://github.com/pharaox/carnalitas_sex) | 0.13.0 | Tested playset |
+| 12 | [Carnalitas Slavery Reimagined](https://github.com/pharaox/carnalitas_x) | 0.33.0 | Tested playset |
+| 13 | [Carnalitas Prostitution Reimagined](https://github.com/pharaox/carnalitas_pr) | 0.9.1 | Tested playset |
+| 14 | [Carnalitas Historical Prostitution Doctrines](https://github.com/pharaox/carnalitas_pr) | 0.5.0 | Tested playset |
 | 15 | [Skimpy Accessories](https://github.com/PerplexedPeach/skimpy_accessories) | 0.2.5 | Related portrait mod |
 | 16 | Skimpy Accessories CBO Compatibility | 0.2.5 (generated) | Related compatibility patch |
 | 17 | Skimpy Accessories CFP Compatibility | 0.2.5 (generated) | Related compatibility patch |
